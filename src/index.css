@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 font-sans antialiased; }
+  h1, h2, h3, h4 { @apply font-display; color: black; }
+  [dir='rtl'] body { font-family: 'Noto Nastaliq Urdu', 'Inter', serif; line-height: 2; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition-all duration-200 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-brand-600 text-white shadow-lg shadow-brand-600/25 hover:-translate-y-0.5 hover:bg-brand-700; }
+  .btn-gold { @apply btn bg-gold-500 text-slate-900 shadow-lg shadow-gold-500/30 hover:-translate-y-0.5 hover:bg-gold-400; }
+  .btn-ghost { @apply btn border border-slate-200 hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800; }
+  .btn-danger { @apply btn bg-rose-600 text-white hover:bg-rose-700; }
+  .btn-sm { @apply px-3 py-1.5 text-xs; }
+  .card { @apply rounded-2xl border border-slate-100 bg-white shadow-sm transition-all duration-300 dark:border-slate-800 dark:bg-slate-900; }
+  .card-hover { @apply card hover:-translate-y-1 hover:shadow-xl hover:shadow-brand-900/10; }
+  .input { @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm outline-none transition focus:border-transparent focus:ring-2 focus:ring-brand-500 dark:border-slate-700 dark:bg-slate-900; }
+  .label { @apply mb-1 block text-sm font-medium text-slate-600 dark:text-slate-300; }
+  .container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+}
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+.fade-up { animation: fadeUp 0.6s ease both; }
+.float { animation: float 6s ease-in-out infinite; }
+.pattern { background-image: radial-gradient(rgba(255,255,255,0.12) 1px, transparent 1px); background-size: 22px 22px; }
+@media print { header, aside, footer, .no-print { display: none !important; } }
