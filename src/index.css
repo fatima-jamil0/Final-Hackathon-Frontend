@@ -4,7 +4,7 @@
 
 @layer base {
   body { @apply bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 font-sans antialiased; }
-  h1, h2, h3, h4 { @apply font-display; color: black; }
+  h1, h2, h3, h4 { @apply font-display;}
   [dir='rtl'] body { font-family: 'Noto Nastaliq Urdu', 'Inter', serif; line-height: 2; }
 }
 

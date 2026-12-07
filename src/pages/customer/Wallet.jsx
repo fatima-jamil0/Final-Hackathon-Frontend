@@ -25,8 +25,8 @@ export default function CustomerWallet() {
     <>
       <PageHeader title="Sahulat Wallet" sub={t('simulated')} />
       <div className="grid gap-5 lg:grid-cols-3">
-        <div className="pattern rounded-3xl bg-gradient-to-br from-brand-800 to-brand-500 p-7 text-white shadow-xl lg:col-span-2">
-          <p className="text-sm text-brand-100">Available balance</p><p className="mt-2 font-display text-5xl font-extrabold">{money(d.balance)}</p><p className="mt-6 text-xs text-brand-200">⚠️ Simulated wallet. No real money is used.</p>
+        <div className="pattern rounded-3xl bg-gradient-to-br from-brand-800 to-brand-500 p-7 text-black dark:text-white shadow-xl lg:col-span-2">
+          <p className="text-sm text-green-800 text-brand-100">Available balance</p><p className="mt-2 font-display text-5xl font-extrabold">{money(d.balance)}</p><p className="mt-6 text-green-800 text-xs text-brand-200">⚠️ Simulated wallet. No real money is used.</p>
         </div>
         <div className="card space-y-3 p-5"><p className="font-bold">Add money (simulated)</p>
           <div className="flex flex-wrap gap-2">{[500, 1000, 2000, 5000].map((a) => <button key={a} onClick={() => setAmount(a)} className={`btn-sm rounded-lg border px-3 py-1.5 text-xs font-semibold ${amount === a ? 'border-brand-600 bg-brand-50 text-brand-700 dark:bg-brand-900' : 'border-slate-200 dark:border-slate-700'}`}>{a}</button>)}</div>

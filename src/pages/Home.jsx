@@ -32,9 +32,9 @@ export default function Home() {
         <div className="float absolute -bottom-24 left-0 h-72 w-72 rounded-full bg-white/10 blur-3xl" style={{ animationDelay: '2s' }} />
         <div className="container-x relative grid items-center gap-10 py-20 lg:grid-cols-2 lg:py-28">
           <div className="fade-up">
-            <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm backdrop-blur"><BadgeCheck className="h-4 w-4 text-gold-400" /> Trusted across Pakistan</span>
-            <h1 className="mt-5 text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">{t('hero_title')}</h1>
-            <p className="mt-5 max-w-xl text-lg text-brand-100">{t('hero_sub')}</p>
+            <span className="inline-flex items-center gap-2 rounded-full bg-white/15 text-black dark:text-white px-4 py-1.5 text-sm backdrop-blur"><BadgeCheck className="h-4 w-4 text-gold-400" /> Trusted across Pakistan</span>
+            <h1 className="mt-5 text-4xl font-extrabold leading-tight text-black sm:text-5xl lg:text-6xl dark:text-white">{t('hero_title')}</h1>
+            <p className="mt-5 max-w-xl text-lg text-green-800 text-brand-100">{t('hero_sub')}</p>
             <form onSubmit={go} className="mt-8 flex flex-col gap-2 rounded-2xl bg-white p-2 shadow-2xl sm:flex-row">
               <div className="flex flex-1 items-center gap-2 px-3"><Search className="h-5 w-5 text-slate-400" /><input value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('search_placeholder')} className="w-full bg-transparent py-3 text-slate-800 outline-none" /></div>
               <div className="flex items-center gap-2 border-slate-200 px-3 sm:border-s"><MapPin className="h-5 w-5 text-slate-400" /><input value={city} onChange={(e) => setCity(e.target.value)} placeholder={t('city')} className="w-full bg-transparent py-3 text-slate-800 outline-none sm:w-32" /></div>
@@ -129,8 +129,8 @@ export default function Home() {
       {/* CTA */}
       <section className="container-x">
         <div className="pattern relative overflow-hidden rounded-3xl bg-gradient-to-r from-brand-700 to-brand-500 p-10 text-center text-white sm:p-14">
-          <h2 className="text-3xl font-bold sm:text-4xl">{t('cta_title')}</h2>
-          <p className="mx-auto mt-3 max-w-xl text-brand-100">{t('cta_sub')}</p>
+          <h2 className="text-3xl text-black dark:text-white font-bold sm:text-4xl">{t('cta_title')}</h2>
+          <p className="mx-auto mt-3 max-w-xl text-green-800 text-brand-100">{t('cta_sub')}</p>
           <div className="mt-6 flex flex-wrap justify-center gap-3"><Link to="/register" className="btn-gold">{t('register')}</Link><Link to="/services" className="btn bg-white/15 text-white hover:bg-white/25">{t('nav_services')}</Link></div>
         </div>
       </section>
